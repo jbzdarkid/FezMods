@@ -1,6 +1,6 @@
 <Metadata>
   <Name>FlickerFreeFez</Name>
-  <Description>Softens the graveyard lightning flashes to reduce photosensitivity risk.</Description>
+  <Description>Softens various lighting effects to reduce sensitivity risk</Description>
   <Author>darkid</Author>
   <Version>0.1.0</Version>
   <LibraryName>FlickerFreeFez.dll</LibraryName>
