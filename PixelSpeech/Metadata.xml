@@ -1,0 +1,11 @@
+<Metadata>
+  <Name>PixelSpeech</Name>
+  <Description>Shows Zuish speech bubbles in the regular game font</Description>
+  <Author>darkid</Author>
+  <Version>0.1.0</Version>
+  <LibraryName>PixelSpeech.dll</LibraryName>
+  <Entrypoint>PixelSpeech.ModComponent</Entrypoint>
+  <Dependencies>
+    <DependencyInfo Name="HAT" MinimumVersion="3.0" />
+  </Dependencies>
+</Metadata>
